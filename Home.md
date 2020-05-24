@@ -7,5 +7,6 @@ clone the project
 * Migrate database
 
 **admin credentials**
+
 username/email: admin@admin.com
 password: 12345678
