@@ -6,7 +6,6 @@ clone the project
 * set up database credentials in .env file
 * Migrate database
 
-**admin credentials**
-
-username/email: admin@admin.com
+**admin credentials**<br />
+username/email: admin@admin.com<br />
 password: 12345678
